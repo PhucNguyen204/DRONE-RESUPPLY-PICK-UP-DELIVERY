@@ -1,0 +1,9 @@
+*.txt
+
+*.pdf
+
+*.md
+
+output/
+
+__pycache__/
